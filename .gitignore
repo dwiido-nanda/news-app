@@ -1,0 +1,12 @@
+local.properties
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+*.apk
+*.aab
+*.jks
+*.keystore
+captures/
+.DS_Store

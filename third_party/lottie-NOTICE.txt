@@ -1,0 +1,4 @@
+Empty-state animations in app/src/main/res/raw/lottie_*.json are recoloured copies of free LottieFiles animations
+(Lottie Simple License, https://lottiefiles.com/page/license):
+- lottie_search_*: "Search file"   https://lottiefiles.com/free-animation/search-file-4Xyy3zQKe7
+- lottie_nodata_*: "No data found" https://lottiefiles.com/free-animation/no-data-found-tFPLTzqY9s
